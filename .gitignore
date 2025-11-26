@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+.env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+*.log
+log/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Selenium drivers (если хранишь вручную)
+chromedriver*
+geckodriver*
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Cache
+.cache/
+pytest_cache/
+
+# Environment variables
+*.env
+.env*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
